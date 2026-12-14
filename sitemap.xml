@@ -2,8 +2,8 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://jimtooher.com/</loc>
-    <lastmod>2026-10-26</lastmod>
-    <image:image><image:loc>https://jimtooher.com/images/jim-tooher-headshot.jpg</image:loc></image:image>
+    <lastmod>2026-12-14</lastmod>
+    <image:image><image:loc>https://jimtooher.com/images/jim-tooher-portrait.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://jimtooher.com/show/</loc>
@@ -83,7 +83,10 @@
   </url>
   <url>
     <loc>https://jimtooher.com/about/</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <image:image><image:loc>https://jimtooher.com/images/jim-tooher-headshot.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jimtooher.com/images/jim-tooher-portrait.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jimtooher.com/images/jim-tooher-beach.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jimtooher.com/images/jim-tooher-gold-bust.jpg</image:loc></image:image>
   </url>
 </urlset>
